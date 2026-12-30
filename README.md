@@ -16,7 +16,7 @@ Cần Windows 10/11 (đã thử trên Windows 11).
 - **Thoát**
 
 ## Công cụ thay đổi gì trên máy
-- DNS của card mạng thành `1.1.1.1`, `8.8.8.8` (chỉ khi DNS hiện tại không tìm được máy chủ Steam). **Thoát không tự trả lại DNS**, hãy chọn "Trả DNS về như cũ".
+- DNS của card mạng thành `1.1.1.1`, `8.8.8.8` và bản IPv6 của hai máy chủ đó (chỉ khi DNS hiện tại không tìm được máy chủ Steam). **Thoát không tự trả lại DNS**, hãy chọn "Trả DNS về như cũ".
 - Cấu hình proxy tự động của Windows, chỉ cho tên miền Steam. Trả lại khi Thoát.
 - "Mở cùng Windows": một dòng trong `HKCU\...\Run`.
 - Vài file `.txt` / `.log` cạnh file exe để lưu cài đặt cũ.
